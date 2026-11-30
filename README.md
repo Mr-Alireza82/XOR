@@ -635,6 +635,7 @@ XOR mixes data with a key, but alone it is easy to break. The next step is a rea
 - [Base Conversion — Bits, Bytes and the Four Number Bases](https://github.com/Mr-Alireza82/Base-Conversion)
 - [ANSI X9.19 — Retail MAC Algorithm](https://github.com/Mr-Alireza82/ANSI-X9.19-Retail-MAC-Algorithm)
 - [DES and Triple DES — Data Encryption Standard](https://github.com/Mr-Alireza82/DES) *(next)*
+- [MAC — Message Authentication Codes for Payment Systems](https://github.com/Mr-Alireza82/MAC)
 
 ---
 
