@@ -354,7 +354,7 @@ Byte by byte:
 
 Why it is safe: from [§11](#11-hiding-and-revealing--why-xor-is-in-every-cipher), one component alone is like a ciphertext without its key — it says **nothing** about $K$. Only all components together reveal it.
 
-(`0123456789ABCDEF` is the demonstration key K1 of the [ANSI X9.19 Retail MAC article](https://github.com/Mr-Alireza82/ANSI-X9.19-Retail-MAC-Algorithm).)
+(`0123456789ABCDEF` is the demonstration key K1 of the [ANSI X9.19 Retail MAC article](https://github.com/Mr-Alireza82/MAC/blob/main/docs/ansi-x9.19-retail.md).)
 
 > [!IMPORTANT]
 > Demonstration values only. Real components are generated randomly, printed in sealed PIN mailers or smart cards, and entered directly into an HSM or a secure key-loading device — never into ordinary software.
@@ -400,7 +400,7 @@ Why XOR with the card number? The same PIN on two different cards gives two diff
 
 ## 14. Retail MAC and CBC Chaining
 
-The [ANSI X9.19 Retail MAC](https://github.com/Mr-Alireza82/ANSI-X9.19-Retail-MAC-Algorithm) — and the CBC mode of every block cipher — chains blocks together with XOR:
+The [ANSI X9.19 Retail MAC](https://github.com/Mr-Alireza82/MAC/blob/main/docs/ansi-x9.19-retail.md) — and the CBC mode of every block cipher — chains blocks together with XOR:
 
 $$H_i = E_{K_1}(M_i \oplus H_{i-1})$$
 
@@ -633,7 +633,8 @@ XOR mixes data with a key, but alone it is easy to break. The next step is a rea
 **Related articles:**
 
 - [Base Conversion — Bits, Bytes and the Four Number Bases](https://github.com/Mr-Alireza82/Base-Conversion)
-- [ANSI X9.19 — Retail MAC Algorithm](https://github.com/Mr-Alireza82/ANSI-X9.19-Retail-MAC-Algorithm)
+- [ANSI X9.19 — Retail MAC Algorithm](https://github.com/Mr-Alireza82/MAC/blob/main/docs/ansi-x9.19-retail.md)
+- [ANSI X9.9 — Wholesale MAC Algorithm](https://github.com/Mr-Alireza82/MAC/blob/main/docs/ansi-x9.9-wholesale.md)
 - [DES and Triple DES — Data Encryption Standard](https://github.com/Mr-Alireza82/DES) *(next)*
 - [MAC — Message Authentication Codes for Payment Systems](https://github.com/Mr-Alireza82/MAC)
 
